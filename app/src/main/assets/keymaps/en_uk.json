@@ -1,0 +1,182 @@
+{
+  "id": "en_uk",
+  "displayName": "English (UK)",
+  "shortLabel": "UK",
+  "localeTag": "en-GB",
+  "isRtl": false,
+  "nativeName": "English (United Kingdom)",
+  "layers": {
+    "default": [
+      {
+        "keys": [
+          { "code": "q", "label": "q", "secondaryLabel": "1", "longPress": ["1"] },
+          { "code": "w", "label": "w", "secondaryLabel": "2", "longPress": ["2"] },
+          { "code": "e", "label": "e", "secondaryLabel": "3", "longPress": ["3", "é", "è"] },
+          { "code": "r", "label": "r", "secondaryLabel": "4", "longPress": ["4"] },
+          { "code": "t", "label": "t", "secondaryLabel": "5", "longPress": ["5"] },
+          { "code": "y", "label": "y", "secondaryLabel": "6", "longPress": ["6"] },
+          { "code": "u", "label": "u", "secondaryLabel": "7", "longPress": ["7", "ú"] },
+          { "code": "i", "label": "i", "secondaryLabel": "8", "longPress": ["8", "í"] },
+          { "code": "o", "label": "o", "secondaryLabel": "9", "longPress": ["9", "ó"] },
+          { "code": "p", "label": "p", "secondaryLabel": "0", "longPress": ["0"] }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "a", "label": "a", "longPress": ["á", "@"] },
+          { "code": "s", "label": "s", "longPress": ["ß", "£"] },
+          { "code": "d", "label": "d" },
+          { "code": "f", "label": "f" },
+          { "code": "g", "label": "g" },
+          { "code": "h", "label": "h" },
+          { "code": "j", "label": "j" },
+          { "code": "k", "label": "k" },
+          { "code": "l", "label": "l" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SHIFT", "label": "⇧", "type": "SHIFT", "weight": 1.4 },
+          { "code": "z", "label": "z" },
+          { "code": "x", "label": "x" },
+          { "code": "c", "label": "c", "longPress": ["ç"] },
+          { "code": "v", "label": "v" },
+          { "code": "b", "label": "b" },
+          { "code": "n", "label": "n" },
+          { "code": "m", "label": "m" },
+          { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.3 },
+          { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 },
+          { "code": ",", "label": ",", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "SPACE", "label": "English (UK)", "type": "SPACE", "weight": 4.2 },
+          { "code": ".", "label": ".", "type": "PUNCTUATION", "weight": 0.9, "longPress": ["!", "?"] },
+          { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }
+        ]
+      }
+    ],
+    "shift": [
+      {
+        "keys": [
+          { "code": "Q", "label": "Q" },
+          { "code": "W", "label": "W" },
+          { "code": "E", "label": "E" },
+          { "code": "R", "label": "R" },
+          { "code": "T", "label": "T" },
+          { "code": "Y", "label": "Y" },
+          { "code": "U", "label": "U" },
+          { "code": "I", "label": "I" },
+          { "code": "O", "label": "O" },
+          { "code": "P", "label": "P" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "A", "label": "A" },
+          { "code": "S", "label": "S" },
+          { "code": "D", "label": "D" },
+          { "code": "F", "label": "F" },
+          { "code": "G", "label": "G" },
+          { "code": "H", "label": "H" },
+          { "code": "J", "label": "J" },
+          { "code": "K", "label": "K" },
+          { "code": "L", "label": "L" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SHIFT", "label": "⇧", "type": "SHIFT", "weight": 1.4 },
+          { "code": "Z", "label": "Z" },
+          { "code": "X", "label": "X" },
+          { "code": "C", "label": "C" },
+          { "code": "V", "label": "V" },
+          { "code": "B", "label": "B" },
+          { "code": "N", "label": "N" },
+          { "code": "M", "label": "M" },
+          { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.3 },
+          { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 },
+          { "code": ",", "label": ",", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "SPACE", "label": "English (UK)", "type": "SPACE", "weight": 4.2 },
+          { "code": ".", "label": ".", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }
+        ]
+      }
+    ],
+    "symbols": [
+      {
+        "keys": [
+          { "code": "1", "label": "1" }, { "code": "2", "label": "2" }, { "code": "3", "label": "3" },
+          { "code": "4", "label": "4" }, { "code": "5", "label": "5" }, { "code": "6", "label": "6" },
+          { "code": "7", "label": "7" }, { "code": "8", "label": "8" }, { "code": "9", "label": "9" }, { "code": "0", "label": "0" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "@", "label": "@" }, { "code": "#", "label": "#" }, { "code": "£", "label": "£", "longPress": ["$", "€"] },
+          { "code": "_", "label": "_" }, { "code": "&", "label": "&" }, { "code": "-", "label": "-" },
+          { "code": "+", "label": "+" }, { "code": "(", "label": "(" }, { "code": ")", "label": ")" }, { "code": "/", "label": "/" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SYMBOLS_EXT", "label": "=\\<", "type": "MODE", "weight": 1.4 },
+          { "code": "*", "label": "*" }, { "code": "\"", "label": "\"" }, { "code": "'", "label": "'" },
+          { "code": ":", "label": ":" }, { "code": ";", "label": ";" }, { "code": "!", "label": "!" }, { "code": "?", "label": "?" },
+          { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "ALPHA", "label": "ABC", "type": "MODE", "weight": 1.3 },
+          { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 },
+          { "code": ",", "label": ",", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "SPACE", "label": "English (UK)", "type": "SPACE", "weight": 4.2 },
+          { "code": ".", "label": ".", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }
+        ]
+      }
+    ],
+    "symbols_ext": [
+      {
+        "keys": [
+          { "code": "~", "label": "~" }, { "code": "`", "label": "`" }, { "code": "|", "label": "|" },
+          { "code": "•", "label": "•" }, { "code": "√", "label": "√" }, { "code": "π", "label": "π" },
+          { "code": "÷", "label": "÷" }, { "code": "×", "label": "×" }, { "code": "¶", "label": "¶" }, { "code": "∆", "label": "∆" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "$", "label": "$" }, { "code": "€", "label": "€" }, { "code": "৳", "label": "৳" },
+          { "code": "^", "label": "^" }, { "code": "°", "label": "°" }, { "code": "=", "label": "=" },
+          { "code": "{", "label": "{" }, { "code": "}", "label": "}" }, { "code": "[", "label": "[" }, { "code": "]", "label": "]" }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.4 },
+          { "code": "%", "label": "%" }, { "code": "©", "label": "©" }, { "code": "®", "label": "®" },
+          { "code": "™", "label": "™" }, { "code": "✓", "label": "✓" }, { "code": "<", "label": "<" }, { "code": ">", "label": ">" },
+          { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }
+        ]
+      },
+      {
+        "keys": [
+          { "code": "ALPHA", "label": "ABC", "type": "MODE", "weight": 1.3 },
+          { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 },
+          { "code": ",", "label": ",", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "SPACE", "label": "English (UK)", "type": "SPACE", "weight": 4.2 },
+          { "code": ".", "label": ".", "type": "PUNCTUATION", "weight": 0.9 },
+          { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }
+        ]
+      }
+    ]
+  }
+}

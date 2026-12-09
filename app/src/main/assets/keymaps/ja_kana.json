@@ -1,0 +1,34 @@
+{
+  "id": "ja_kana",
+  "displayName": "Japanese",
+  "shortLabel": "日本語",
+  "localeTag": "ja-JP",
+  "isRtl": false,
+  "nativeName": "日本語",
+  "layers": {
+    "default": [
+      { "keys": [{ "code": "あ", "label": "あ", "longPress": ["い", "う", "え", "お"] }, { "code": "か", "label": "か", "longPress": ["き", "く", "け", "こ"] }, { "code": "さ", "label": "さ", "longPress": ["し", "す", "せ", "そ"] }, { "code": "た", "label": "た", "longPress": ["ち", "つ", "て", "と"] }, { "code": "な", "label": "な", "longPress": ["に", "ぬ", "ね", "の"] }, { "code": "は", "label": "は", "longPress": ["ひ", "ふ", "へ", "ほ"] }, { "code": "ま", "label": "ま", "longPress": ["み", "む", "め", "も"] }, { "code": "や", "label": "や", "longPress": ["ゆ", "よ"] }, { "code": "ら", "label": "ら", "longPress": ["り", "る", "れ", "ろ"] }, { "code": "わ", "label": "わ", "longPress": ["を", "ん"] }] },
+      { "keys": [{ "code": "い", "label": "い" }, { "code": "き", "label": "き" }, { "code": "し", "label": "し" }, { "code": "ち", "label": "ち" }, { "code": "に", "label": "に" }, { "code": "ひ", "label": "ひ" }, { "code": "み", "label": "み" }, { "code": "ゆ", "label": "ゆ" }, { "code": "り", "label": "り" }, { "code": "ん", "label": "ん" }] },
+      { "keys": [{ "code": "SHIFT", "label": "カタ", "type": "SHIFT", "weight": 1.3 }, { "code": "う", "label": "う" }, { "code": "く", "label": "く" }, { "code": "す", "label": "す" }, { "code": "つ", "label": "つ", "longPress": ["っ"] }, { "code": "ぬ", "label": "ぬ" }, { "code": "ふ", "label": "ふ" }, { "code": "ー", "label": "ー" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "、", "label": "、", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "日本語", "type": "SPACE", "weight": 4.2 }, { "code": "。", "label": "。", "type": "PUNCTUATION", "weight": 0.9, "longPress": ["！", "？"] }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "shift": [
+      { "keys": [{ "code": "ア", "label": "ア", "longPress": ["イ", "ウ", "エ", "オ"] }, { "code": "カ", "label": "カ", "longPress": ["キ", "ク", "ケ", "コ"] }, { "code": "サ", "label": "サ", "longPress": ["シ", "ス", "セ", "ソ"] }, { "code": "タ", "label": "タ", "longPress": ["チ", "ツ", "テ", "ト"] }, { "code": "ナ", "label": "ナ", "longPress": ["ニ", "ヌ", "ネ", "ノ"] }, { "code": "ハ", "label": "ハ", "longPress": ["ヒ", "フ", "ヘ", "ホ"] }, { "code": "マ", "label": "マ", "longPress": ["ミ", "ム", "メ", "モ"] }, { "code": "ヤ", "label": "ヤ", "longPress": ["ユ", "ヨ"] }, { "code": "ラ", "label": "ラ", "longPress": ["リ", "ル", "レ", "ロ"] }, { "code": "ワ", "label": "ワ", "longPress": ["ヲ", "ン"] }] },
+      { "keys": [{ "code": "エ", "label": "エ" }, { "code": "ケ", "label": "ケ" }, { "code": "セ", "label": "セ" }, { "code": "テ", "label": "テ" }, { "code": "ネ", "label": "ネ" }, { "code": "ヘ", "label": "ヘ" }, { "code": "メ", "label": "メ" }, { "code": "ヨ", "label": "ヨ" }, { "code": "レ", "label": "レ" }, { "code": "ン", "label": "ン" }] },
+      { "keys": [{ "code": "SHIFT", "label": "ひら", "type": "SHIFT", "weight": 1.3 }, { "code": "オ", "label": "オ" }, { "code": "コ", "label": "コ" }, { "code": "ソ", "label": "ソ" }, { "code": "ト", "label": "ト" }, { "code": "ノ", "label": "ノ" }, { "code": "ホ", "label": "ホ" }, { "code": "モ", "label": "モ" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "、", "label": "、", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "日本語", "type": "SPACE", "weight": 4.2 }, { "code": "。", "label": "。", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "symbols": [
+      { "keys": [{ "code": "1", "label": "1" }, { "code": "2", "label": "2" }, { "code": "3", "label": "3" }, { "code": "4", "label": "4" }, { "code": "5", "label": "5" }, { "code": "6", "label": "6" }, { "code": "7", "label": "7" }, { "code": "8", "label": "8" }, { "code": "9", "label": "9" }, { "code": "0", "label": "0" }] },
+      { "keys": [{ "code": "@", "label": "@" }, { "code": "#", "label": "#" }, { "code": "¥", "label": "¥" }, { "code": "_", "label": "_" }, { "code": "&", "label": "&" }, { "code": "-", "label": "-" }, { "code": "+", "label": "+" }, { "code": "「", "label": "「" }, { "code": "」", "label": "」" }, { "code": "/", "label": "/" }] },
+      { "keys": [{ "code": "SYMBOLS_EXT", "label": "=\\<", "type": "MODE", "weight": 1.4 }, { "code": "*", "label": "*" }, { "code": "\"", "label": "\"" }, { "code": "'", "label": "'" }, { "code": "：", "label": "：" }, { "code": "；", "label": "；" }, { "code": "！", "label": "！" }, { "code": "？", "label": "？" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "ALPHA", "label": "あいう", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "、", "label": "、", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "日本語", "type": "SPACE", "weight": 4.2 }, { "code": "。", "label": "。", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "symbols_ext": [
+      { "keys": [{ "code": "え", "label": "え" }, { "code": "け", "label": "け" }, { "code": "せ", "label": "せ" }, { "code": "て", "label": "て" }, { "code": "ね", "label": "ね" }, { "code": "へ", "label": "へ" }, { "code": "め", "label": "め" }, { "code": "よ", "label": "よ" }, { "code": "れ", "label": "れ" }, { "code": "ろ", "label": "ろ" }] },
+      { "keys": [{ "code": "お", "label": "お" }, { "code": "こ", "label": "こ" }, { "code": "そ", "label": "そ" }, { "code": "と", "label": "と" }, { "code": "の", "label": "の" }, { "code": "ほ", "label": "ほ" }, { "code": "も", "label": "も" }, { "code": "る", "label": "る" }, { "code": "を", "label": "を" }, { "code": "～", "label": "～" }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?123", "type": "MODE", "weight": 1.4 }, { "code": "(", "label": "(" }, { "code": ")", "label": ")" }, { "code": "{", "label": "{" }, { "code": "}", "label": "}" }, { "code": "[", "label": "[" }, { "code": "]", "label": "]" }, { "code": "=", "label": "=" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "ALPHA", "label": "あいう", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "、", "label": "、", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "日本語", "type": "SPACE", "weight": 4.2 }, { "code": "。", "label": "。", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ]
+  }
+}

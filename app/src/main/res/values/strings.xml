@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AuraKey</string>
+    <string name="ime_service_name">AuraKey Liquid Glass</string>
+    <string name="ime_subtype_en_us">English (US)</string>
+    <string name="ime_subtype_bn_bd">বাংলা (Bengali)</string>
+</resources>

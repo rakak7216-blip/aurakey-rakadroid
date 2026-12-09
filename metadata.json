@@ -1,0 +1,6 @@
+{
+  "name": "AuraKey",
+  "description": "Liquid-glass open-source AI keyboard for Android with mechanical audio, JSON keymaps, and multimodal Gemini voice typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

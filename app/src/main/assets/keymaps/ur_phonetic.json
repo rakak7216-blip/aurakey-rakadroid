@@ -1,0 +1,34 @@
+{
+  "id": "ur_phonetic",
+  "displayName": "Urdu",
+  "shortLabel": "اردو",
+  "localeTag": "ur-PK",
+  "isRtl": true,
+  "nativeName": "اردو",
+  "layers": {
+    "default": [
+      { "keys": [{ "code": "ق", "label": "ق" }, { "code": "و", "label": "و" }, { "code": "ع", "label": "ع" }, { "code": "ر", "label": "ر", "longPress": ["ڑ"] }, { "code": "ت", "label": "ت", "longPress": ["ٹ", "ث"] }, { "code": "ے", "label": "ے" }, { "code": "ء", "label": "ء" }, { "code": "ی", "label": "ی" }, { "code": "ہ", "label": "ہ" }, { "code": "پ", "label": "پ" }] },
+      { "keys": [{ "code": "ا", "label": "ا", "longPress": ["آ"] }, { "code": "س", "label": "س", "longPress": ["ش", "ص"] }, { "code": "د", "label": "د", "longPress": ["ڈ", "ذ"] }, { "code": "ف", "label": "ف" }, { "code": "گ", "label": "گ", "longPress": ["غ"] }, { "code": "ح", "label": "ح", "longPress": ["ھ"] }, { "code": "ج", "label": "ج", "longPress": ["ژ"] }, { "code": "ک", "label": "ک", "longPress": ["خ"] }, { "code": "ل", "label": "ل" }] },
+      { "keys": [{ "code": "SHIFT", "label": "⇧", "type": "SHIFT", "weight": 1.4 }, { "code": "ز", "label": "ز", "longPress": ["ذ", "ض", "ظ"] }, { "code": "ش", "label": "ش" }, { "code": "چ", "label": "چ" }, { "code": "ط", "label": "ط" }, { "code": "ب", "label": "ب" }, { "code": "ن", "label": "ن", "longPress": ["ں"] }, { "code": "م", "label": "م" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?۱۲۳", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "،", "label": "،", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "اردو", "type": "SPACE", "weight": 4.2 }, { "code": "۔", "label": "۔", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "shift": [
+      { "keys": [{ "code": "ض", "label": "ض" }, { "code": "ص", "label": "ص" }, { "code": "غ", "label": "غ" }, { "code": "ڑ", "label": "ڑ" }, { "code": "ٹ", "label": "ٹ" }, { "code": "ث", "label": "ث" }, { "code": "ظ", "label": "ظ" }, { "code": "ئ", "label": "ئ" }, { "code": "ۃ", "label": "ۃ" }, { "code": "ھ", "label": "ھ" }] },
+      { "keys": [{ "code": "آ", "label": "آ" }, { "code": "ش", "label": "ش" }, { "code": "ڈ", "label": "ڈ" }, { "code": "ذ", "label": "ذ" }, { "code": "ژ", "label": "ژ" }, { "code": "خ", "label": "خ" }, { "code": "ں", "label": "ں" }, { "code": "؟", "label": "؟" }, { "code": "!", "label": "!" }] },
+      { "keys": [{ "code": "SHIFT", "label": "⇧", "type": "SHIFT", "weight": 1.4 }, { "code": "َ", "label": "َ" }, { "code": "ِ", "label": "ِ" }, { "code": "ُ", "label": "ُ" }, { "code": "ّ", "label": "ّ" }, { "code": "ً", "label": "ً" }, { "code": "؛", "label": "؛" }, { "code": ":", "label": ":" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?۱۲۳", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "،", "label": "،", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "اردو", "type": "SPACE", "weight": 4.2 }, { "code": "۔", "label": "۔", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "symbols": [
+      { "keys": [{ "code": "1", "label": "۱" }, { "code": "2", "label": "۲" }, { "code": "3", "label": "۳" }, { "code": "4", "label": "۴" }, { "code": "5", "label": "۵" }, { "code": "6", "label": "۶" }, { "code": "7", "label": "۷" }, { "code": "8", "label": "۸" }, { "code": "9", "label": "۹" }, { "code": "0", "label": "۰" }] },
+      { "keys": [{ "code": "@", "label": "@" }, { "code": "#", "label": "#" }, { "code": "$", "label": "$" }, { "code": "_", "label": "_" }, { "code": "&", "label": "&" }, { "code": "-", "label": "-" }, { "code": "+", "label": "+" }, { "code": "(", "label": "(" }, { "code": ")", "label": ")" }, { "code": "/", "label": "/" }] },
+      { "keys": [{ "code": "SYMBOLS_EXT", "label": "=\\<", "type": "MODE", "weight": 1.4 }, { "code": "*", "label": "*" }, { "code": "\"", "label": "\"" }, { "code": "'", "label": "'" }, { "code": ":", "label": ":" }, { "code": "؛", "label": "؛" }, { "code": "!", "label": "!" }, { "code": "؟", "label": "؟" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "ALPHA", "label": "ابپ", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "،", "label": "،", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "اردو", "type": "SPACE", "weight": 4.2 }, { "code": "۔", "label": "۔", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ],
+    "symbols_ext": [
+      { "keys": [{ "code": "1", "label": "1" }, { "code": "2", "label": "2" }, { "code": "3", "label": "3" }, { "code": "4", "label": "4" }, { "code": "5", "label": "5" }, { "code": "6", "label": "6" }, { "code": "7", "label": "7" }, { "code": "8", "label": "8" }, { "code": "9", "label": "9" }, { "code": "0", "label": "0" }] },
+      { "keys": [{ "code": "~", "label": "~" }, { "code": "`", "label": "`" }, { "code": "|", "label": "|" }, { "code": "%", "label": "%" }, { "code": "=", "label": "=" }, { "code": "{", "label": "{" }, { "code": "}", "label": "}" }, { "code": "[", "label": "[" }, { "code": "]", "label": "]" }, { "code": "\\", "label": "\\" }] },
+      { "keys": [{ "code": "SYMBOLS", "label": "?۱۲۳", "type": "MODE", "weight": 1.4 }, { "code": "₨", "label": "₨" }, { "code": "€", "label": "€" }, { "code": "£", "label": "£" }, { "code": "^", "label": "^" }, { "code": "°", "label": "°" }, { "code": "<", "label": "<" }, { "code": ">", "label": ">" }, { "code": "BACKSPACE", "label": "⌫", "type": "BACKSPACE", "weight": 1.4 }] },
+      { "keys": [{ "code": "ALPHA", "label": "ابپ", "type": "MODE", "weight": 1.3 }, { "code": "GLOBE", "label": "🌐", "type": "GLOBE", "weight": 1.0 }, { "code": "،", "label": "،", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "SPACE", "label": "اردو", "type": "SPACE", "weight": 4.2 }, { "code": "۔", "label": "۔", "type": "PUNCTUATION", "weight": 0.9 }, { "code": "ENTER", "label": "↵", "type": "ENTER", "weight": 1.5 }] }
+    ]
+  }
+}
